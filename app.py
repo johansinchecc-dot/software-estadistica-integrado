@@ -109,15 +109,9 @@ def pagina_inicio():
                 font-size: 0.9rem !important;
             }
             .vibrant-hero .float-group {
-                width: 100% !important;
-                padding-left: 0 !important;
-                display: flex !important;
-                justify-content: center !important;
+                display: none !important;
             }
-            .vibrant-hero svg {
-                width: 210px !important;
-                height: auto !important;
-            }
+
             .splash-overlay svg {
                 width: 260px !important;
                 height: auto !important;
