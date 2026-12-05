@@ -312,7 +312,6 @@ def aplicar_tema_global():
                 padding: 0.4rem 0.65rem !important;
             }}
         }}
-    </style>
   
     </style>
     """, unsafe_allow_html=True)
