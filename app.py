@@ -46,12 +46,25 @@ def pagina_inicio():
             @keyframes fadeOutSplash { 0% { opacity: 1; visibility: visible; } 75% { opacity: 1; visibility: visible; } 100% { opacity: 0; visibility: hidden; } }
             @keyframes drawCurve { to { stroke-dashoffset: 0; } }
             @keyframes growBar { 0% { transform: scaleY(0); } 100% { transform: scaleY(1); } }
-            .splash-overlay { position: fixed !important;top: 0 !important; left: 0 !important;width: 100vw !important; height: 100vh !important; background: radial-gradient(circle at center, #1E3A8A 0%, #0F172A 100%) !important;z-index: 2147483647 !important;display: flex; flex-direction: column; align-items: center; justify-content: center; color: white; animation: fadeOutSplash 2.2s ease-in-out forwards;pointer-events: none;}
+            .splash-overlay {
+                position: fixed !important; top: 0 !important; left: 0 !important;
+                width: 100vw !important; height: 100vh !important;
+                background: radial-gradient(circle at center, #1E3A8A 0%, #0F172A 100%) !important;
+                z-index: 2147483647 !important;
+                display: flex; flex-direction: column; align-items: center; justify-content: center;
+                padding: 1.5rem; box-sizing: border-box; text-align: center;
+                color: white; animation: fadeOutSplash 2.2s ease-in-out forwards; pointer-events: none;
+            }
+            .splash-overlay svg { width: 82vw; max-width: 340px; height: auto; }
             .gauss-path { stroke-dasharray: 450; stroke-dashoffset: 450; animation: drawCurve 1.3s ease-out forwards; }
             .bar-anim { transform-origin: bottom; animation: growBar 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+            @media (max-width: 768px) {
+                .splash-overlay h1 { font-size: 2.2rem !important; }
+                .splash-overlay p { font-size: 0.95rem !important; }
+            }
         </style>
         <div class="splash-overlay">
-            <svg width="440" height="250" viewBox="0 0 260 150" fill="none" xmlns="http://w3.org">
+            <svg viewBox="0 0 260 150" fill="none" xmlns="http://w3.org">
                 <line x1="20" y1="130" x2="240" y2="130" stroke="rgba(255,255,255,0.35)" stroke-width="2.5"/>
                 <rect class="bar-anim" x="42" y="92" width="24" height="38" rx="4" fill="#38BDF8" fill-opacity="0.65"/>
                 <rect class="bar-anim" x="78" y="62" width="24" height="68" rx="4" fill="#60A5FA" fill-opacity="0.85"/>
@@ -61,10 +74,11 @@ def pagina_inicio():
                 <path class="gauss-path" d="M 25 126 C 65 126, 95 28, 130 28 C 165 28, 195 126, 235 126" stroke="#FBBF24" stroke-width="4.5" stroke-linecap="round"/>
                 <circle cx="130" cy="28" r="5" fill="#FBBF24"/>
             </svg>
-            <h1 style="margin: 1rem 0 0.3rem 0; font-size: 3.4rem; font-weight: 800; letter-spacing: 1.5px;">StatLab</h1>
-            <p style="color: #93C5FD; font-size: 1.25rem; margin: 0; font-weight: 500;">Inicializando Motor de Estadística Descriptiva...</p>
+            <h1 style="margin: 1rem 0 0.3rem 0; font-size: 3rem; font-weight: 800; letter-spacing: 1.5px;">StatLab</h1>
+            <p style="color: #93C5FD; font-size: 1.15rem; margin: 0; font-weight: 500;">Inicializando Motor de Estadística Descriptiva...</p>
         </div>
         """, unsafe_allow_html=True)
+
     st.markdown("""
     <style>
         @keyframes spinSlow { 100% { transform: rotate(360deg); } }
