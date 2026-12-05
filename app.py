@@ -90,6 +90,62 @@ def pagina_inicio():
         }
         .ring-spin { transform-origin: 130px 85px; animation: spinSlow 18s linear infinite; }
         .float-group { animation: waveMove 3.5s ease-in-out infinite; }
+                /* =========================================================
+           DISEÑO RESPONSIVO MÓVIL PARA LA PORTADA (.vibrant-hero)
+           ========================================================= */
+        @media (max-width: 768px) {
+            .vibrant-hero {
+                flex-direction: column !important;
+                align-items: flex-start !important;
+                padding: 1.4rem 1.1rem !important;
+                border-radius: 16px !important;
+                gap: 1rem !important;
+            }
+            .vibrant-hero h1 {
+                font-size: 1.45rem !important;
+                line-height: 1.25 !important;
+            }
+            .vibrant-hero p {
+                font-size: 0.9rem !important;
+            }
+            .vibrant-hero .float-group {
+                width: 100% !important;
+                padding-left: 0 !important;
+                display: flex !important;
+                justify-content: center !important;
+            }
+            .vibrant-hero svg {
+                width: 210px !important;
+                height: auto !important;
+            }
+            .splash-overlay svg {
+                width: 260px !important;
+                height: auto !important;
+            }
+            .splash-overlay h1 {
+                font-size: 2.3rem !important;
+            }
+            .splash-overlay p {
+                font-size: 0.95rem !important;
+                text-align: center !important;
+                padding: 0 1rem !important;
+            }
+            .feature-card {
+                padding: 1.1rem !important;
+                height: auto !important;
+                margin-bottom: 0.5rem !important;
+            }
+            [data-testid="stPageLink-NavLink"] {
+                width: 100% !important;
+                justify-content: center !important;
+                margin-top: 0.35rem !important;
+                background: rgba(56, 189, 248, 0.14) !important;
+                border: 1px solid rgba(56, 189, 248, 0.4) !important;
+                border-radius: 8px !important;
+                padding: 0.45rem 0.8rem !important;
+            }
+        }
+
     </style>
     <div class="vibrant-hero">
         <div class="hero-glow"></div>
