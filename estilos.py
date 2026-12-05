@@ -236,5 +236,50 @@ def aplicar_tema_global():
 
         .stTabs [data-baseweb="tab"] {{ color: #94A3B8 !important; font-weight: 700 !important; }}
         .stTabs [aria-selected="true"] {{ color: {color_acento} !important; border-bottom-color: {color_acento} !important; }}
+                /* =========================================================
+           DISEÑO RESPONSIVO PARA CELULARES Y TABLETS (MÓVIL)
+           ========================================================= */
+        @media (max-width: 768px) {{
+            .block-container {{
+                padding-left: 0.85rem !important;
+                padding-right: 0.85rem !important;
+                padding-top: 1.5rem !important;
+            }}
+            [data-testid="stHorizontalBlock"] {{
+                flex-direction: column !important;
+                gap: 0.75rem !important;
+            }}
+            [data-testid="stColumn"] {{
+                width: 100% !important;
+                flex: 1 1 100% !important;
+                min-width: 100% !important;
+            }}
+            .katex-display {{
+                overflow-x: auto !important;
+                overflow-y: hidden !important;
+                padding-bottom: 0.4rem !important;
+                font-size: 0.88rem !important;
+            }}
+            .hero-box h1, .header-module h1, .header-sim h1 {{
+                font-size: 1.32rem !important;
+                line-height: 1.3 !important;
+            }}
+            .hero-box, .header-module, .header-sim {{
+                padding: 1.1rem 1rem !important;
+            }}
+            .kpi-val, .kpi-v {{
+                font-size: 1.25rem !important;
+            }}
+            [data-baseweb="tab-list"] {{
+                overflow-x: auto !important;
+                flex-wrap: nowrap !important;
+                scrollbar-width: thin !important;
+            }}
+            [data-baseweb="tab"] {{
+                white-space: nowrap !important;
+                font-size: 0.82rem !important;
+            }}
+        }}
+
     </style>
     """, unsafe_allow_html=True)
