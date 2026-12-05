@@ -47,53 +47,55 @@ def pagina_inicio():
             @keyframes drawCurve { to { stroke-dashoffset: 0; } }
             @keyframes growBar { 0% { transform: scaleY(0); } 100% { transform: scaleY(1); } }
             .splash-overlay {
-                position: fixed !important; top: 0 !important; left: 0 !important;
+                position: fixed !important; inset: 0 !important;
                 width: 100vw !important; height: 100vh !important;
                 background: radial-gradient(circle at center, #1E3A8A 0%, #0F172A 100%) !important;
                 z-index: 2147483647 !important;
-                display: flex !important; flex-direction: column !important;
-                align-items: center !important; justify-content: center !important;
-                gap: 0.75rem !important; padding: 1.5rem !important;
-                box-sizing: border-box !important; text-align: center !important;
+                display: grid !important; place-items: center !important;
+                padding: 1.5rem !important; box-sizing: border-box !important;
                 animation: fadeOutSplash 2.2s ease-in-out forwards !important;
                 pointer-events: none !important;
             }
-            .splash-overlay svg {
-                width: 80vw !important; max-width: 340px !important; height: auto !important;
-                display: block !important; margin: 0 auto !important;
+            .splash-box {
+                display: flex !important; flex-direction: column !important;
+                align-items: center !important; justify-content: center !important;
+                text-align: center !important; width: 100% !important; max-width: 480px !important;
             }
-            .splash-overlay h1 {
-                margin: 0.2rem 0 0 0 !important; padding: 0 !important;
-                width: 100% !important; text-align: center !important;
-                color: #FFFFFF !important; font-size: clamp(2.2rem, 5vw, 3.2rem) !important;
+            .splash-box svg {
+                width: 75vw !important; max-width: 340px !important; height: auto !important;
+                display: block !important; margin: 0 auto 1rem auto !important;
+            }
+            .splash-title {
+                color: #FFFFFF !important; font-size: clamp(2.3rem, 5vw, 3.4rem) !important;
                 font-weight: 800 !important; letter-spacing: 1.5px !important;
-                line-height: 1.1 !important;
+                line-height: 1.1 !important; margin: 0 0 0.45rem 0 !important;
+                text-align: center !important;
             }
-            .splash-overlay p {
-                margin: 0 !important; padding: 0 !important;
-                width: 100% !important; text-align: center !important;
+            .splash-sub {
                 color: #93C5FD !important; font-size: clamp(0.95rem, 2vw, 1.2rem) !important;
                 font-weight: 500 !important; line-height: 1.4 !important;
+                margin: 0 !important; text-align: center !important;
             }
             .gauss-path { stroke-dasharray: 450; stroke-dashoffset: 450; animation: drawCurve 1.3s ease-out forwards; }
             .bar-anim { transform-origin: bottom; animation: growBar 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
         </style>
         <div class="splash-overlay" translate="no">
-            <svg viewBox="0 0 260 150" fill="none" xmlns="http://w3.org">
-                <line x1="20" y1="130" x2="240" y2="130" stroke="rgba(255,255,255,0.35)" stroke-width="2.5"/>
-                <rect class="bar-anim" x="42" y="92" width="24" height="38" rx="4" fill="#38BDF8" fill-opacity="0.65"/>
-                <rect class="bar-anim" x="78" y="62" width="24" height="68" rx="4" fill="#60A5FA" fill-opacity="0.85"/>
-                <rect class="bar-anim" x="118" y="34" width="24" height="96" rx="4" fill="#93C5FD"/>
-                <rect class="bar-anim" x="158" y="62" width="24" height="68" rx="4" fill="#60A5FA" fill-opacity="0.85"/>
-                <rect class="bar-anim" x="194" y="92" width="24" height="38" rx="4" fill="#38BDF8" fill-opacity="0.65"/>
-                <path class="gauss-path" d="M 25 126 C 65 126, 95 28, 130 28 C 165 28, 195 126, 235 126" stroke="#FBBF24" stroke-width="4.5" stroke-linecap="round"/>
-                <circle cx="130" cy="28" r="5" fill="#FBBF24"/>
-            </svg>
-            <h1>StatLab</h1>
-            <p>Inicializando Motor de Estadística Descriptiva...</p>
+            <div class="splash-box">
+                <svg viewBox="0 0 260 150" fill="none" xmlns="http://w3.org">
+                    <line x1="20" y1="130" x2="240" y2="130" stroke="rgba(255,255,255,0.35)" stroke-width="2.5"/>
+                    <rect class="bar-anim" x="42" y="92" width="24" height="38" rx="4" fill="#38BDF8" fill-opacity="0.65"/>
+                    <rect class="bar-anim" x="78" y="62" width="24" height="68" rx="4" fill="#60A5FA" fill-opacity="0.85"/>
+                    <rect class="bar-anim" x="118" y="34" width="24" height="96" rx="4" fill="#93C5FD"/>
+                    <rect class="bar-anim" x="158" y="62" width="24" height="68" rx="4" fill="#60A5FA" fill-opacity="0.85"/>
+                    <rect class="bar-anim" x="194" y="92" width="24" height="38" rx="4" fill="#38BDF8" fill-opacity="0.65"/>
+                    <path class="gauss-path" d="M 25 126 C 65 126, 95 28, 130 28 C 165 28, 195 126, 235 126" stroke="#FBBF24" stroke-width="4.5" stroke-linecap="round"/>
+                    <circle cx="130" cy="28" r="5" fill="#FBBF24"/>
+                </svg>
+                <div class="splash-title">StatLab</div>
+                <div class="splash-sub">Inicializando Motor de Estadística Descriptiva...</div>
+            </div>
         </div>
         """, unsafe_allow_html=True)
-
 
     st.markdown("""
     <style>
