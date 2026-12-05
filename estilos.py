@@ -236,50 +236,83 @@ def aplicar_tema_global():
 
         .stTabs [data-baseweb="tab"] {{ color: #94A3B8 !important; font-weight: 700 !important; }}
         .stTabs [aria-selected="true"] {{ color: {color_acento} !important; border-bottom-color: {color_acento} !important; }}
-                /* =========================================================
-           DISEÑO RESPONSIVO PARA CELULARES Y TABLETS (MÓVIL)
-           ========================================================= */
+         /* =========================================================
+        OPTIMIZACIÓN INTEGRAL PARA CELULARES (MÓVIL < 768px)
+        ========================================================= */
         @media (max-width: 768px) {{
-            .block-container {{
-                padding-left: 0.85rem !important;
-                padding-right: 0.85rem !important;
-                padding-top: 1.5rem !important;
+            html, body, .stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"] {{
+                max-width: 100vw !important;
+                overflow-x: hidden !important;
             }}
+            .block-container {{
+                padding: 3.2rem 0.75rem 1.5rem 0.75rem !important;
+                max-width: 100% !important;
+            }}
+            /* Restaurar botón para abrir el menú de páginas en celular */
+            [data-testid="stToolbar"], [data-testid="stSidebarCollapsedControl"] {{
+                visibility: visible !important;
+                height: auto !important;
+            }}
+            /* Suavizar fondo animado para lectura clara en pantalla chica */
+            #statlab-live-bg {{
+                opacity: 0.30 !important;
+            }}
+            /* Apilar todas las columnas verticalmente al 100% */
             [data-testid="stHorizontalBlock"] {{
                 flex-direction: column !important;
-                gap: 0.75rem !important;
+                align-items: stretch !important;
+                gap: 0.65rem !important;
             }}
             [data-testid="stColumn"] {{
                 width: 100% !important;
                 flex: 1 1 100% !important;
                 min-width: 100% !important;
+                max-width: 100% !important;
             }}
+            /* Ajustar encabezados, tarjetas y métricas KPI */
+            .hero-box, .header-module, .header-sim {{
+                padding: 1rem 0.9rem !important;
+                border-radius: 10px !important;
+            }}
+            .hero-box h1, .header-module h1, .header-sim h1 {{
+                font-size: 1.22rem !important;
+                line-height: 1.28 !important;
+            }}
+            .hero-box p, .header-module p, .header-sim p {{
+                font-size: 0.85rem !important;
+            }}
+            .feature-card, .stat-card, .kpi-box, .kpi-sim {{
+                padding: 0.85rem !important;
+                margin-bottom: 0.5rem !important;
+            }}
+            .kpi-val, .kpi-v, [data-testid="stMetricValue"] {{
+                font-size: 1.2rem !important;
+            }}
+            /* Scroll interno en fórmulas LaTeX, tablas y gráficos */
             .katex-display {{
                 overflow-x: auto !important;
                 overflow-y: hidden !important;
-                padding-bottom: 0.4rem !important;
-                font-size: 0.88rem !important;
+                padding: 0.5rem !important;
+                font-size: 0.82rem !important;
+                max-width: 100% !important;
             }}
-            .hero-box h1, .header-module h1, .header-sim h1 {{
-                font-size: 1.32rem !important;
-                line-height: 1.3 !important;
+            [data-testid="stDataFrame"], .js-plotly-plot {{
+                max-width: 100% !important;
+                overflow-x: auto !important;
             }}
-            .hero-box, .header-module, .header-sim {{
-                padding: 1.1rem 1rem !important;
-            }}
-            .kpi-val, .kpi-v {{
-                font-size: 1.25rem !important;
-            }}
+            /* Pestañas deslizables horizontalmente */
             [data-baseweb="tab-list"] {{
                 overflow-x: auto !important;
                 flex-wrap: nowrap !important;
-                scrollbar-width: thin !important;
+                gap: 0.25rem !important;
             }}
             [data-baseweb="tab"] {{
                 white-space: nowrap !important;
-                font-size: 0.82rem !important;
+                font-size: 0.8rem !important;
+                padding: 0.4rem 0.65rem !important;
             }}
         }}
-
+    </style>
+  
     </style>
     """, unsafe_allow_html=True)
