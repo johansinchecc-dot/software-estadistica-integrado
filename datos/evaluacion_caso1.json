@@ -1,0 +1,9 @@
+{
+  "enunciado": "Una empresa desea contratar personal para ocupar el cargo de Asistente Administrativo. Para realizar una selección objetiva, se aplicó una evaluación de conocimientos y habilidades a 40 postulantes, obteniendo puntajes en una escala de 0 a 30 puntos. La empresa considera que los postulantes con 24 puntos o más tienen un desempeño destacado y pasarán a la siguiente etapa del proceso de selección.",
+  "puntajes": [
+    18, 21, 14, 27, 19, 23, 16, 20, 25, 22,
+    22, 17, 25, 16, 20, 18, 24, 21, 15, 19,
+    21, 19, 21, 23, 16, 22, 20, 17, 24, 18,
+    24, 20, 18, 26, 15, 21, 28, 19, 23, 17
+  ]
+}

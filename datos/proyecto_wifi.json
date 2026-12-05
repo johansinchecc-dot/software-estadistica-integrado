@@ -1,0 +1,139 @@
+{
+  "titulo": "ANÁLISIS ESTADÍSTICO DEL RENDIMIENTO DE UNA RED INALÁMBRICA WI-FI MEDIANTE TÉCNICAS ESTADÍSTICAS",
+  "planteamiento": [
+    "Las redes inalámbricas Wi-Fi constituyen una infraestructura tecnológica fundamental para proporcionar conectividad a diferentes usuarios y dispositivos. Su rendimiento depende de diversos factores, entre ellos la cantidad de usuarios conectados simultáneamente, la intensidad de la señal, la velocidad de descarga, la latencia y la pérdida de paquetes.",
+    "Cuando aumenta la cantidad de dispositivos conectados, pueden presentarse variaciones en el comportamiento de la red, como incrementos en los tiempos de respuesta, disminución de la velocidad de descarga y mayor probabilidad de interrupciones o incidencias en el servicio.",
+    "Por esta razón, resulta importante analizar el comportamiento de estas variables mediante herramientas estadísticas que permitan organizar la información, identificar características de funcionamiento y estudiar las posibles relaciones entre los factores que intervienen en el rendimiento de una red inalámbrica.",
+    "Para desarrollar este proyecto académico se plantea un escenario simulado de monitoreo de una red Wi-Fi. Se utilizarán datos ficticios, elaborados con fines educativos, que representan diferentes condiciones de funcionamiento durante determinados periodos de observación.",
+    "El estudio considerará variables relacionadas con la utilización y el rendimiento de la red, con la finalidad de disponer de una base de datos que permita desarrollar posteriormente los contenidos del curso de Estadística."
+  ],
+  "problema_general": "¿De qué manera el análisis estadístico de la cantidad de usuarios conectados, la intensidad de señal, la latencia, la velocidad de descarga y la pérdida de paquetes permite estudiar e interpretar el rendimiento de una red inalámbrica Wi-Fi?",
+  "problemas_especificos": [
+    "¿Cuáles son las características de los datos relacionados con el funcionamiento de la red inalámbrica?",
+    "¿Cómo varían las condiciones de rendimiento de la red ante diferentes cantidades de usuarios conectados?",
+    "¿Qué comportamiento presentan la latencia, la velocidad de descarga y la pérdida de paquetes?",
+    "¿Qué relación puede existir entre la cantidad de usuarios conectados y la latencia?",
+    "¿Cómo pueden representarse diferentes escenarios de funcionamiento mediante datos estadísticos?"
+  ],
+  "objetivo_general": "Analizar estadísticamente el rendimiento de una red inalámbrica Wi-Fi mediante un conjunto de datos simulados que representan diferentes condiciones de conectividad y funcionamiento.",
+  "objetivos_especificos": [
+    "Establecer un escenario de monitoreo simulado para una red inalámbrica Wi-Fi.",
+    "Identificar las variables relacionadas con el rendimiento de la red.",
+    "Construir una base de datos organizada con observaciones de diferentes periodos de funcionamiento.",
+    "Examinar el comportamiento de los usuarios conectados, la señal, la latencia, la velocidad de descarga y la pérdida de paquetes.",
+    "Disponer de información estructurada para desarrollar los contenidos estadísticos del curso."
+  ],
+  "justificacion": [
+    "El estudio se justifica por la importancia de comprender el comportamiento de las redes inalámbricas y los factores que pueden afectar su rendimiento.",
+    "Desde el ámbito académico, el proyecto permite utilizar un caso relacionado con la Ingeniería de Sistemas para trabajar con información tecnológica y aplicar los conocimientos de Estadística a una situación concreta.",
+    "Asimismo, la utilización de datos simulados permite desarrollar un ejercicio controlado, en el que se conocen las variables, las características de las observaciones y las condiciones establecidas para el escenario.",
+    "Los resultados obtenidos tendrán carácter académico y no deberán interpretarse como mediciones reales de una infraestructura de telecomunicaciones."
+  ],
+  "delimitacion": {
+    "ambito": "El proyecto se desarrolla sobre un escenario hipotético de una red inalámbrica Wi-Fi. No se encuentra asociado a una institución, empresa o infraestructura de telecomunicaciones real.",
+    "temporal": "Monitoreo de 30 días, considerando 8 horas de observación por día. Universo: N = 30 × 8 = 240 periodos horarios.",
+    "tematica": [
+      "Cantidad de usuarios conectados.",
+      "Intensidad de señal inalámbrica.",
+      "Latencia.",
+      "Velocidad de descarga.",
+      "Porcentaje de pérdida de paquetes.",
+      "Cantidad de incidencias.",
+      "Estado del servicio."
+    ]
+  },
+  "poblacion_muestra": [
+    {"Elemento": "6.1. Población (N)", "Detalle": "240 periodos horarios de monitoreo contemplados en el escenario simulado de la red Wi-Fi."},
+    {"Elemento": "6.2. Muestra (n)", "Detalle": "51 observaciones correspondientes a periodos horarios simulados (decisión de diseño del ejercicio, no cálculo de tamaño muestral)."},
+    {"Elemento": "6.3. Unidad de observación", "Detalle": "Cada periodo de una hora de monitoreo simulado."},
+    {"Elemento": "6.4. Unidad de análisis", "Detalle": "El comportamiento del rendimiento de la red inalámbrica Wi-Fi durante cada periodo de observación."},
+    {"Elemento": "6.5. Marco muestral", "Detalle": "La relación hipotética de los 240 periodos horarios que conforman el escenario de monitoreo planteado."}
+  ],
+  "variables": [
+    {"Variable": "Identificador", "Simbolo": "ID", "Descripcion": "Número de identificación de cada observación", "Tipo": "Cualitativa nominal (identificador)"},
+    {"Variable": "Usuarios conectados", "Simbolo": "X1", "Descripcion": "Cantidad de dispositivos o usuarios conectados", "Tipo": "Cuantitativa discreta"},
+    {"Variable": "Intensidad de señal", "Simbolo": "X2", "Descripcion": "Nivel de señal inalámbrica expresado en dBm", "Tipo": "Cuantitativa continua"},
+    {"Variable": "Latencia", "Simbolo": "Y", "Descripcion": "Tiempo de respuesta de la red, expresado en milisegundos", "Tipo": "Cuantitativa continua"},
+    {"Variable": "Velocidad de descarga", "Simbolo": "X3", "Descripcion": "Velocidad de descarga expresada en Mbps", "Tipo": "Cuantitativa continua"},
+    {"Variable": "Pérdida de paquetes", "Simbolo": "X4", "Descripcion": "Porcentaje de paquetes perdidos", "Tipo": "Cuantitativa continua"},
+    {"Variable": "Incidencias", "Simbolo": "X5", "Descripcion": "Número de incidencias registradas en el periodo", "Tipo": "Cuantitativa discreta"},
+    {"Variable": "Estado del servicio", "Simbolo": "Z", "Descripcion": "Clasificación del funcionamiento de la red", "Tipo": "Cualitativa nominal dicotómica"}
+  ],
+  "estructura_bd": [
+    {"Columna": "A", "Nombre": "ID", "Unidad": "Identificador"},
+    {"Columna": "B", "Nombre": "Usuarios", "Unidad": "Usuarios conectados"},
+    {"Columna": "C", "Nombre": "Señal", "Unidad": "dBm"},
+    {"Columna": "D", "Nombre": "Latencia", "Unidad": "ms"},
+    {"Columna": "E", "Nombre": "Descarga", "Unidad": "Mbps"},
+    {"Columna": "F", "Nombre": "Pérdida", "Unidad": "%"},
+    {"Columna": "G", "Nombre": "Incidencias", "Unidad": "Número de incidencias"},
+    {"Columna": "H", "Nombre": "Estado", "Unidad": "Estable / Degradado"}
+  ],
+  "consideraciones": [
+    "El proyecto utiliza información simulada y no mediciones reales.",
+    "Los resultados representan exclusivamente el escenario académico propuesto.",
+    "La población de 240 periodos corresponde a una delimitación hipotética del ejercicio.",
+    "La muestra de 51 observaciones fue establecida para desarrollar el trabajo.",
+    "Los resultados no deben generalizarse a otras redes inalámbricas.",
+    "La clasificación del estado del servicio responde a los criterios operativos definidos en este documento.",
+    "Las relaciones estadísticas que posteriormente se estudien no demostrarán por sí mismas relaciones de causalidad."
+  ],
+  "conclusion": [
+    "El proyecto propone el análisis estadístico de una red inalámbrica Wi-Fi mediante un escenario simulado de monitoreo, conformado por una población hipotética de 240 periodos horarios y una muestra de 51 observaciones.",
+    "La base de datos considera variables relacionadas con la utilización de la red y sus condiciones de rendimiento, como la cantidad de usuarios conectados, la intensidad de señal, la latencia, la velocidad de descarga, la pérdida de paquetes y las incidencias.",
+    "Esta estructura proporciona una base de información organizada para desarrollar el proyecto integrador de Estadística, manteniendo una relación directa con un problema tecnológico propio de la Ingeniería de Sistemas."
+  ],
+  "base_datos": [
+    {"ID": 1, "Usuarios": 8, "Senal": -52, "Latencia": 19, "Descarga": 88, "Perdida": 0.2, "Incidencias": 0, "Estado": "Estable"},
+    {"ID": 2, "Usuarios": 12, "Senal": -55, "Latencia": 23, "Descarga": 82, "Perdida": 0.3, "Incidencias": 1, "Estado": "Estable"},
+    {"ID": 3, "Usuarios": 15, "Senal": -58, "Latencia": 27, "Descarga": 78, "Perdida": 0.5, "Incidencias": 0, "Estado": "Estable"},
+    {"ID": 4, "Usuarios": 10, "Senal": -50, "Latencia": 20, "Descarga": 91, "Perdida": 0.2, "Incidencias": 0, "Estado": "Estable"},
+    {"ID": 5, "Usuarios": 18, "Senal": -60, "Latencia": 31, "Descarga": 72, "Perdida": 0.8, "Incidencias": 1, "Estado": "Estable"},
+    {"ID": 6, "Usuarios": 22, "Senal": -63, "Latencia": 37, "Descarga": 66, "Perdida": 1.0, "Incidencias": 1, "Estado": "Estable"},
+    {"ID": 7, "Usuarios": 14, "Senal": -57, "Latencia": 25, "Descarga": 80, "Perdida": 0.4, "Incidencias": 0, "Estado": "Estable"},
+    {"ID": 8, "Usuarios": 25, "Senal": -65, "Latencia": 43, "Descarga": 60, "Perdida": 1.4, "Incidencias": 2, "Estado": "Estable"},
+    {"ID": 9, "Usuarios": 28, "Senal": -68, "Latencia": 48, "Descarga": 55, "Perdida": 1.7, "Incidencias": 1, "Estado": "Estable"},
+    {"ID": 10, "Usuarios": 20, "Senal": -61, "Latencia": 34, "Descarga": 70, "Perdida": 0.9, "Incidencias": 0, "Estado": "Estable"},
+    {"ID": 11, "Usuarios": 30, "Senal": -70, "Latencia": 53, "Descarga": 49, "Perdida": 2.3, "Incidencias": 2, "Estado": "Degradado"},
+    {"ID": 12, "Usuarios": 16, "Senal": -56, "Latencia": 28, "Descarga": 79, "Perdida": 0.5, "Incidencias": 0, "Estado": "Estable"},
+    {"ID": 13, "Usuarios": 24, "Senal": -64, "Latencia": 41, "Descarga": 62, "Perdida": 1.2, "Incidencias": 1, "Estado": "Estable"},
+    {"ID": 14, "Usuarios": 32, "Senal": -72, "Latencia": 59, "Descarga": 43, "Perdida": 2.8, "Incidencias": 3, "Estado": "Degradado"},
+    {"ID": 15, "Usuarios": 19, "Senal": -59, "Latencia": 32, "Descarga": 73, "Perdida": 0.7, "Incidencias": 1, "Estado": "Estable"},
+    {"ID": 16, "Usuarios": 27, "Senal": -66, "Latencia": 46, "Descarga": 57, "Perdida": 1.6, "Incidencias": 1, "Estado": "Estable"},
+    {"ID": 17, "Usuarios": 35, "Senal": -75, "Latencia": 67, "Descarga": 35, "Perdida": 3.6, "Incidencias": 4, "Estado": "Degradado"},
+    {"ID": 18, "Usuarios": 11, "Senal": -53, "Latencia": 21, "Descarga": 86, "Perdida": 0.3, "Incidencias": 0, "Estado": "Estable"},
+    {"ID": 19, "Usuarios": 21, "Senal": -62, "Latencia": 36, "Descarga": 68, "Perdida": 1.0, "Incidencias": 1, "Estado": "Estable"},
+    {"ID": 20, "Usuarios": 29, "Senal": -69, "Latencia": 51, "Descarga": 51, "Perdida": 2.1, "Incidencias": 2, "Estado": "Degradado"},
+    {"ID": 21, "Usuarios": 17, "Senal": -58, "Latencia": 29, "Descarga": 76, "Perdida": 0.6, "Incidencias": 0, "Estado": "Estable"},
+    {"ID": 22, "Usuarios": 26, "Senal": -67, "Latencia": 47, "Descarga": 56, "Perdida": 1.8, "Incidencias": 2, "Estado": "Estable"},
+    {"ID": 23, "Usuarios": 33, "Senal": -73, "Latencia": 62, "Descarga": 40, "Perdida": 3.1, "Incidencias": 3, "Estado": "Degradado"},
+    {"ID": 24, "Usuarios": 13, "Senal": -54, "Latencia": 24, "Descarga": 83, "Perdida": 0.4, "Incidencias": 0, "Estado": "Estable"},
+    {"ID": 25, "Usuarios": 23, "Senal": -63, "Latencia": 39, "Descarga": 65, "Perdida": 1.1, "Incidencias": 1, "Estado": "Estable"},
+    {"ID": 26, "Usuarios": 31, "Senal": -71, "Latencia": 56, "Descarga": 46, "Perdida": 2.5, "Incidencias": 2, "Estado": "Degradado"},
+    {"ID": 27, "Usuarios": 9, "Senal": -51, "Latencia": 18, "Descarga": 90, "Perdida": 0.2, "Incidencias": 0, "Estado": "Estable"},
+    {"ID": 28, "Usuarios": 18, "Senal": -57, "Latencia": 30, "Descarga": 77, "Perdida": 0.6, "Incidencias": 1, "Estado": "Estable"},
+    {"ID": 29, "Usuarios": 34, "Senal": -74, "Latencia": 64, "Descarga": 38, "Perdida": 3.3, "Incidencias": 3, "Estado": "Degradado"},
+    {"ID": 30, "Usuarios": 22, "Senal": -60, "Latencia": 35, "Descarga": 71, "Perdida": 0.9, "Incidencias": 1, "Estado": "Estable"},
+    {"ID": 31, "Usuarios": 15, "Senal": -55, "Latencia": 26, "Descarga": 81, "Perdida": 0.4, "Incidencias": 0, "Estado": "Estable"},
+    {"ID": 32, "Usuarios": 28, "Senal": -65, "Latencia": 45, "Descarga": 59, "Perdida": 1.5, "Incidencias": 1, "Estado": "Estable"},
+    {"ID": 33, "Usuarios": 36, "Senal": -76, "Latencia": 69, "Descarga": 32, "Perdida": 3.9, "Incidencias": 4, "Estado": "Degradado"},
+    {"ID": 34, "Usuarios": 12, "Senal": -52, "Latencia": 22, "Descarga": 87, "Perdida": 0.3, "Incidencias": 0, "Estado": "Estable"},
+    {"ID": 35, "Usuarios": 25, "Senal": -64, "Latencia": 42, "Descarga": 63, "Perdida": 1.3, "Incidencias": 1, "Estado": "Estable"},
+    {"ID": 36, "Usuarios": 30, "Senal": -68, "Latencia": 52, "Descarga": 50, "Perdida": 2.2, "Incidencias": 2, "Estado": "Degradado"},
+    {"ID": 37, "Usuarios": 16, "Senal": -56, "Latencia": 27, "Descarga": 80, "Perdida": 0.5, "Incidencias": 0, "Estado": "Estable"},
+    {"ID": 38, "Usuarios": 27, "Senal": -66, "Latencia": 44, "Descarga": 58, "Perdida": 1.6, "Incidencias": 1, "Estado": "Estable"},
+    {"ID": 39, "Usuarios": 32, "Senal": -72, "Latencia": 60, "Descarga": 42, "Perdida": 2.9, "Incidencias": 3, "Estado": "Degradado"},
+    {"ID": 40, "Usuarios": 14, "Senal": -54, "Latencia": 24, "Descarga": 84, "Perdida": 0.3, "Incidencias": 0, "Estado": "Estable"},
+    {"ID": 41, "Usuarios": 20, "Senal": -59, "Latencia": 33, "Descarga": 74, "Perdida": 0.8, "Incidencias": 1, "Estado": "Estable"},
+    {"ID": 42, "Usuarios": 29, "Senal": -70, "Latencia": 54, "Descarga": 48, "Perdida": 2.4, "Incidencias": 2, "Estado": "Degradado"},
+    {"ID": 43, "Usuarios": 7, "Senal": -49, "Latencia": 17, "Descarga": 94, "Perdida": 0.1, "Incidencias": 0, "Estado": "Estable"},
+    {"ID": 44, "Usuarios": 24, "Senal": -62, "Latencia": 38, "Descarga": 67, "Perdida": 1.0, "Incidencias": 1, "Estado": "Estable"},
+    {"ID": 45, "Usuarios": 35, "Senal": -75, "Latencia": 66, "Descarga": 36, "Perdida": 3.5, "Incidencias": 4, "Estado": "Degradado"},
+    {"ID": 46, "Usuarios": 18, "Senal": -58, "Latencia": 30, "Descarga": 75, "Perdida": 0.6, "Incidencias": 0, "Estado": "Estable"},
+    {"ID": 47, "Usuarios": 26, "Senal": -65, "Latencia": 43, "Descarga": 61, "Perdida": 1.4, "Incidencias": 1, "Estado": "Estable"},
+    {"ID": 48, "Usuarios": 31, "Senal": -71, "Latencia": 57, "Descarga": 45, "Perdida": 2.6, "Incidencias": 3, "Estado": "Degradado"},
+    {"ID": 49, "Usuarios": 11, "Senal": -53, "Latencia": 21, "Descarga": 89, "Perdida": 0.2, "Incidencias": 0, "Estado": "Estable"},
+    {"ID": 50, "Usuarios": 23, "Senal": -61, "Latencia": 37, "Descarga": 69, "Perdida": 0.9, "Incidencias": 1, "Estado": "Estable"},
+    {"ID": 51, "Usuarios": 34, "Senal": -73, "Latencia": 63, "Descarga": 39, "Perdida": 3.2, "Incidencias": 3, "Estado": "Degradado"}
+    ]
+    }

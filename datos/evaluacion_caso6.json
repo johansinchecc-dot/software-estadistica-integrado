@@ -1,0 +1,72 @@
+{
+  "titulo": "Ejercicio 6 – Análisis Estadístico Descriptivo",
+  "subtitulo": "Empresa comercializadora de productos tecnológicos – Desempeño de vendedores",
+  "contexto": "Durante el último trimestre, la gerencia ha observado diferencias importantes en el desempeño de sus vendedores y desea analizar el comportamiento de las ventas mediante herramientas estadísticas.",
+  "poblacion_muestra": {
+    "poblacion": "Todos los vendedores de la empresa comercializadora de productos tecnológicos.",
+    "muestra": "30 vendedores seleccionados inicialmente (ampliada a 34 tras auditoría; 32 registros válidos para Ventas)."
+  },
+  "variables": [
+    {"variable": "Edad del vendedor", "tipo": "Cuantitativa continua", "escala": "Razón"},
+    {"variable": "Área de trabajo", "tipo": "Cualitativa nominal", "escala": "Nominal"},
+    {"variable": "Años de experiencia", "tipo": "Cuantitativa continua", "escala": "Razón"},
+    {"variable": "Número de ventas realizadas", "tipo": "Cuantitativa discreta", "escala": "Razón"},
+    {"variable": "Monto total vendido (S/)", "tipo": "Cuantitativa continua", "escala": "Razón"},
+    {"variable": "Horas de capacitación (h)", "tipo": "Cuantitativa continua", "escala": "Razón"},
+    {"variable": "Nivel de satisfacción laboral", "tipo": "Cualitativa ordinal", "escala": "Ordinal"}
+  ],
+  "auditoria": [
+    {"vendedor": 31, "problema": "Ventas = 'veinticinco' (texto en campo numérico)", "decision": "Convertir 'veinticinco' a 25. Se conserva."},
+    {"vendedor": 32, "problema": "Área = 'b' (minúscula inconsistente)", "decision": "Estandarizar 'b' a 'B'. Se conserva (Ventas = 26)."},
+    {"vendedor": 33, "problema": "Ventas faltante (Monto = S/ 8,500)", "decision": "No imputar; excluir solo del análisis de Ventas."},
+    {"vendedor": 34, "problema": "Ventas = -3 (valor negativo imposible)", "decision": "Excluir Ventas = -3 del análisis de Ventas."}
+  ],
+  "codificacion_area": [
+    {"area": "A", "codigo": 1, "criterio": "Categoría nominal sin jerarquía"},
+    {"area": "B", "codigo": 2, "criterio": "Categoría nominal sin jerarquía"},
+    {"area": "C", "codigo": 3, "criterio": "Categoría nominal sin jerarquía"}
+  ],
+  "interpretaciones": {
+    "comparacion_graficos": "El histograma muestra la distribución cuantitativa agrupada de Ventas (59.38% entre 18 y 27 ventas). El gráfico de barras muestra frecuencias de categorías ordinales de Satisfacción (predomina 'Alta' con 46.67%).",
+    "grafico_circular": "NO es apropiado. El monto vendido es una variable cuantitativa continua con numerosos valores distintos; un gráfico circular generaría demasiados sectores ilegibles. Debe usarse un histograma o barras por intervalos.",
+    "tendencia_central": "Media (22.97) < Mediana (23.5) < Moda (25): ligera asimetría negativa, aunque la distribución es bastante cercana a simétrica.",
+    "cuartiles": "Q1 = 18.25 (el 25% realiza hasta ~18.25 ventas); Q2 = 23.5 (el 50% realiza hasta 23.5 ventas); Q3 = 27 (el 75% realiza hasta 27 ventas).",
+    "dispersion": "Rango = 21 ventas; Varianza = 31.52; Desviación estándar = 5.61 ventas; CV = 24.44% (variabilidad moderada respecto a la media)."
+  },
+  "datos_crudos": [
+    {"Vendedor": 1, "Edad": 22, "Area": "A", "Experiencia": 1, "Ventas": 18, "Monto": 7200, "Capacitacion": 4, "Satisfaccion": "Media"},
+    {"Vendedor": 2, "Edad": 25, "Area": "B", "Experiencia": 3, "Ventas": 24, "Monto": 9600, "Capacitacion": 6, "Satisfaccion": "Alta"},
+    {"Vendedor": 3, "Edad": 28, "Area": "A", "Experiencia": 5, "Ventas": 30, "Monto": 12500, "Capacitacion": 8, "Satisfaccion": "Alta"},
+    {"Vendedor": 4, "Edad": 31, "Area": "C", "Experiencia": 7, "Ventas": 15, "Monto": 6000, "Capacitacion": 2, "Satisfaccion": "Baja"},
+    {"Vendedor": 5, "Edad": 24, "Area": "B", "Experiencia": 2, "Ventas": 22, "Monto": 8800, "Capacitacion": 5, "Satisfaccion": "Media"},
+    {"Vendedor": 6, "Edad": 35, "Area": "A", "Experiencia": 10, "Ventas": 32, "Monto": 13800, "Capacitacion": 10, "Satisfaccion": "Alta"},
+    {"Vendedor": 7, "Edad": 27, "Area": "C", "Experiencia": 4, "Ventas": 20, "Monto": 7900, "Capacitacion": 4, "Satisfaccion": "Media"},
+    {"Vendedor": 8, "Edad": 23, "Area": "B", "Experiencia": 1, "Ventas": 16, "Monto": 6400, "Capacitacion": 3, "Satisfaccion": "Baja"},
+    {"Vendedor": 9, "Edad": 30, "Area": "A", "Experiencia": 6, "Ventas": 28, "Monto": 11700, "Capacitacion": 8, "Satisfaccion": "Alta"},
+    {"Vendedor": 10, "Edad": 26, "Area": "C", "Experiencia": 3, "Ventas": 19, "Monto": 7500, "Capacitacion": 4, "Satisfaccion": "Media"},
+    {"Vendedor": 11, "Edad": 34, "Area": "B", "Experiencia": 9, "Ventas": 31, "Monto": 13200, "Capacitacion": 9, "Satisfaccion": "Alta"},
+    {"Vendedor": 12, "Edad": 29, "Area": "C", "Experiencia": 5, "Ventas": 17, "Monto": 6800, "Capacitacion": 3, "Satisfaccion": "Baja"},
+    {"Vendedor": 13, "Edad": 21, "Area": "A", "Experiencia": 1, "Ventas": 21, "Monto": 8300, "Capacitacion": 5, "Satisfaccion": "Media"},
+    {"Vendedor": 14, "Edad": 32, "Area": "B", "Experiencia": 8, "Ventas": 27, "Monto": 10900, "Capacitacion": 7, "Satisfaccion": "Alta"},
+    {"Vendedor": 15, "Edad": 26, "Area": "A", "Experiencia": 4, "Ventas": 25, "Monto": 10200, "Capacitacion": 6, "Satisfaccion": "Alta"},
+    {"Vendedor": 16, "Edad": 22, "Area": "C", "Experiencia": 1, "Ventas": 14, "Monto": 5700, "Capacitacion": 2, "Satisfaccion": "Baja"},
+    {"Vendedor": 17, "Edad": 29, "Area": "B", "Experiencia": 5, "Ventas": 23, "Monto": 9100, "Capacitacion": 5, "Satisfaccion": "Media"},
+    {"Vendedor": 18, "Edad": 33, "Area": "A", "Experiencia": 8, "Ventas": 29, "Monto": 12100, "Capacitacion": 8, "Satisfaccion": "Alta"},
+    {"Vendedor": 19, "Edad": 25, "Area": "C", "Experiencia": 2, "Ventas": 18, "Monto": 7100, "Capacitacion": 3, "Satisfaccion": "Media"},
+    {"Vendedor": 20, "Edad": 36, "Area": "B", "Experiencia": 11, "Ventas": 34, "Monto": 14500, "Capacitacion": 10, "Satisfaccion": "Alta"},
+    {"Vendedor": 21, "Edad": 28, "Area": "A", "Experiencia": 5, "Ventas": 26, "Monto": 10700, "Capacitacion": 7, "Satisfaccion": "Alta"},
+    {"Vendedor": 22, "Edad": 24, "Area": "C", "Experiencia": 2, "Ventas": 16, "Monto": 6200, "Capacitacion": 2, "Satisfaccion": "Baja"},
+    {"Vendedor": 23, "Edad": 27, "Area": "B", "Experiencia": 4, "Ventas": 24, "Monto": 9700, "Capacitacion": 6, "Satisfaccion": "Alta"},
+    {"Vendedor": 24, "Edad": 31, "Area": "C", "Experiencia": 7, "Ventas": 21, "Monto": 8200, "Capacitacion": 4, "Satisfaccion": "Media"},
+    {"Vendedor": 25, "Edad": 30, "Area": "A", "Experiencia": 6, "Ventas": 27, "Monto": 11300, "Capacitacion": 8, "Satisfaccion": "Alta"},
+    {"Vendedor": 26, "Edad": 23, "Area": "B", "Experiencia": 2, "Ventas": 19, "Monto": 7600, "Capacitacion": 4, "Satisfaccion": "Media"},
+    {"Vendedor": 27, "Edad": 29, "Area": "A", "Experiencia": 5, "Ventas": 25, "Monto": 10100, "Capacitacion": 6, "Satisfaccion": "Alta"},
+    {"Vendedor": 28, "Edad": 22, "Area": "C", "Experiencia": 1, "Ventas": 13, "Monto": 5300, "Capacitacion": 2, "Satisfaccion": "Baja"},
+    {"Vendedor": 29, "Edad": 34, "Area": "B", "Experiencia": 9, "Ventas": 30, "Monto": 12600, "Capacitacion": 9, "Satisfaccion": "Alta"},
+    {"Vendedor": 30, "Edad": 26, "Area": "C", "Experiencia": 3, "Ventas": 20, "Monto": 7800, "Capacitacion": 4, "Satisfaccion": "Media"},
+    {"Vendedor": 31, "Edad": 27, "Area": "B", "Experiencia": null, "Ventas": "veinticinco", "Monto": null, "Capacitacion": null, "Satisfaccion": null},
+    {"Vendedor": 32, "Edad": 29, "Area": "b", "Experiencia": null, "Ventas": 26, "Monto": null, "Capacitacion": null, "Satisfaccion": null},
+    {"Vendedor": 33, "Edad": 31, "Area": "C", "Experiencia": null, "Ventas": null, "Monto": 8500, "Capacitacion": null, "Satisfaccion": null},
+    {"Vendedor": 34, "Edad": 25, "Area": "B", "Experiencia": null, "Ventas": -3, "Monto": null, "Capacitacion": null, "Satisfaccion": null}
+  ]
+}

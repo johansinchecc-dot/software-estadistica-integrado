@@ -1,0 +1,57 @@
+[
+  {
+    "N": "Pregunta 1",
+    "Pregunta": "¿Ha organizado usted, junto con las personas con las que convive, un plan de evacuación ante un sismo?",
+    "Grafico": "Barras Horizontales",
+    "Si_Frec": 1,
+    "No_Frec": 50,
+    "Total": 51,
+    "Si_Porc": "1.96%",
+    "No_Porc": "98.04%",
+    "Justificacion": "Elegimos el gráfico de barras porque nuestra variable es dicotómica, con respuestas Sí y No, y este gráfico permite comparar fácilmente la frecuencia de cada respuesta."
+  },
+  {
+    "N": "Pregunta 2",
+    "Pregunta": "¿Su familia conoce el método de “agacharse, cubrirse y sujetarse” durante un sismo?",
+    "Grafico": "Barras Horizontales",
+    "Si_Frec": 2,
+    "No_Frec": 49,
+    "Total": 51,
+    "Si_Porc": "3.92%",
+    "No_Porc": "96.08%",
+    "Justificacion": "Consideramos las características de la variable y los datos disponibles. Al ser una variable dicotómica, descartamos los gráficos destinados a variables cuantitativas o series. Entre barras y circular, elegimos barras porque facilita la comparación directa."
+  },
+  {
+    "N": "Pregunta 3",
+    "Pregunta": "¿Conoce las zonas seguras de su vivienda en caso de un sismo?",
+    "Grafico": "Circular",
+    "Si_Frec": 11,
+    "No_Frec": 40,
+    "Total": 51,
+    "Si_Porc": "21.57%",
+    "No_Porc": "78.43%",
+    "Justificacion": "Elegimos el gráfico circular porque permite visualizar de forma proporcional las respuestas “Sí” y “No” respecto al total de encuestados."
+  },
+  {
+    "N": "Pregunta 4",
+    "Pregunta": "¿Ha participado alguna vez en un simulacro de sismo?",
+    "Grafico": "Columnas Verticales",
+    "Si_Frec": 28,
+    "No_Frec": 23,
+    "Total": 51,
+    "Si_Porc": "54.90%",
+    "No_Porc": "45.10%",
+    "Justificacion": "Elegimos columnas porque solamente tenemos dos categorías y sus frecuencias son relativamente cercanas, lo que permite comparar visualmente sus alturas de manera clara."
+  },
+  {
+    "N": "Pregunta 5",
+    "Pregunta": "¿Considera que los daños ocasionados por el sismo afectaron las actividades habituales de su hogar?",
+    "Grafico": "Barras Horizontales",
+    "Si_Frec": 0,
+    "No_Frec": 51,
+    "Total": 51,
+    "Si_Porc": "0.00%",
+    "No_Porc": "100.00%",
+    "Justificacion": "Elegimos el gráfico de barras porque permite representar claramente cada respuesta. En esta pregunta, las 51 respuestas se concentran en “No” y no se registran respuestas “Sí”, por lo que las barras permiten visualizar directamente este resultado."
+  }
+]

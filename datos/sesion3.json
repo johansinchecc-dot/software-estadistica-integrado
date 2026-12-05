@@ -1,0 +1,15 @@
+{
+  "titulo_caso": "Evaluación Técnica de Selección de Personal (n = 380 postulantes)",
+  "intervalos": [
+    {"li": 6, "ls": 9, "fi": 5},
+    {"li": 10, "ls": 13, "fi": 89},
+    {"li": 14, "ls": 17, "fi": 100},
+    {"li": 18, "ls": 21, "fi": 56},
+    {"li": 22, "ls": 25, "fi": 57},
+    {"li": 26, "ls": 29, "fi": 73}
+  ],
+  "comparativa_cv": [
+    {"Grupo": "Precios de Golosinas", "Media": 36.50, "Desv_Est": 16.49, "CV": 45.18, "Variabilidad": "Moderada", "Estabilidad": "Moderada"},
+    {"Grupo": "Pruebas Parciales Universitarias", "Media": 15.59, "Desv_Est": 3.02, "CV": 19.37, "Variabilidad": "Baja", "Estabilidad": "Alta"}
+  ]
+}

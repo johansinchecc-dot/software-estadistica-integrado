@@ -1,0 +1,19 @@
+{
+  "encuesta_nominal": [
+    {"N": "Pregunta 1", "Texto": "¿Ha organizado usted, junto con las personas con las que convive, un plan de evacuación ante un sismo?", "Si": 1, "No": 50},
+    {"N": "Pregunta 2", "Texto": "¿Su familia conoce el método de “agacharse, cubrirse y sujetarse” durante un sismo?", "Si": 2, "No": 49},
+    {"N": "Pregunta 3", "Texto": "¿Conoce las zonas seguras de su vivienda en caso de un sismo?", "Si": 11, "No": 40},
+    {"N": "Pregunta 4", "Texto": "¿Ha participado alguna vez en un simulacro de sismo?", "Si": 28, "No": 23},
+    {"N": "Pregunta 5", "Texto": "¿Considera que los daños ocasionados por el sismo afectaron las actividades habituales de su hogar?", "Si": 0, "No": 51}
+  ],
+  "edades": [22, 35, 28, 41, 24, 32, 27, 45, 21, 36, 29, 33, 25, 42, 31, 23, 38, 27, 34, 26, 30, 44, 37, 29, 52, 28, 40, 35, 24, 33, 46, 31, 27, 39, 22, 34, 30, 48, 25, 36, 29, 43, 32, 27, 51, 38, 23, 35, 28, 42, 31],
+  "intervalos": [
+    {"Intervalo": "20–24", "Marca": 22, "fi": 7, "Fi": 7, "xifi": 154, "Li": 19.5},
+    {"Intervalo": "25–29", "Marca": 27, "fi": 13, "Fi": 20, "xifi": 351, "Li": 24.5},
+    {"Intervalo": "30–34", "Marca": 32, "fi": 11, "Fi": 31, "xifi": 352, "Li": 29.5},
+    {"Intervalo": "35–39", "Marca": 37, "fi": 9, "Fi": 40, "xifi": 333, "Li": 34.5},
+    {"Intervalo": "40–44", "Marca": 42, "fi": 6, "Fi": 46, "xifi": 252, "Li": 39.5},
+    {"Intervalo": "45–49", "Marca": 47, "fi": 3, "Fi": 49, "xifi": 141, "Li": 44.5},
+    {"Intervalo": "50–54", "Marca": 52, "fi": 2, "Fi": 51, "xifi": 104, "Li": 49.5}
+  ]
+}
