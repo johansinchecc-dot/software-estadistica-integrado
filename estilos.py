@@ -4,10 +4,14 @@ import streamlit.components.v1 as components
 def aplicar_tema_global():
     st.markdown("""
     <style>
-        [data-testid="stToolbar"] { visibility: hidden !important; height: 0% !important; }
         header[data-testid="stHeader"] { background: transparent !important; }
+        [data-testid="stToolbar"] { visibility: visible !important; }
+        [data-testid="stSidebarCollapsedControl"] { visibility: visible !important; }
+        /* Ocultar solo el menú de desarrollador (Deploy / 3 puntos) sin ocultar el botón del menú lateral */
+        #MainMenu, [data-testid="stAppDeployButton"] { display: none !important; }
     </style>
     """, unsafe_allow_html=True)
+
 
     with st.sidebar:
         st.markdown("### 🎨 Atmósfera Visual")
